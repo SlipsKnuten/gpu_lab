@@ -1,0 +1,11 @@
+[package]
+name = "vectorware_host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cust = "0.3"
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["json"] }     

@@ -1,0 +1,2 @@
+[target.nvptx64-nvidia-cuda]
+linker = "llvm-bitcode-linker"
